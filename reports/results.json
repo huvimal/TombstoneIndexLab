@@ -1,0 +1,42 @@
+{
+  "project": "TombstoneIndexLab",
+  "number": 67,
+  "status": "local_run_passed",
+  "timestamp_utc": "2026-12-08T08:33:48Z",
+  "duration_seconds": 0.19009137153625488,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "mcp": "2.3.0"
+  },
+  "source_sha256": {
+    "common.py": "f195b9f74b106fc8deb5aa2d5f220ffc308c53f4491f5b698328a393827f0702",
+    "experiment.py": "315d15b0c71d550be0171f4b5a7e2a4172ec25ee76c7bb87a4c8540754b4573b",
+    "project.json": "e3e09fa509a958bb1577baf041e1cd77cd7f0756bb7d35facf74dc8275aab503",
+    "requirements.txt": "33eb232b2ead4ffff0e3b1256e457b26477d2ea6eded746b44a2bbcb53463814",
+    "run.py": "87dce0e01f672499c6cf59c0de271ece93cb7a6f260c8d68ef9b6aa5a8698110"
+  },
+  "result": {
+    "before_ids": [
+      "a",
+      "b"
+    ],
+    "after_tombstone_ids": [
+      "b"
+    ],
+    "remaining_after_compaction": 2,
+    "checks": [
+      "Tombstone exclusion survives restart and compaction",
+      "Deleted record excluded from query"
+    ],
+    "scope": "SQLite lexical-index logical deletion and row compaction. No filesystem erasure, backup deletion, embedding migration or privacy-unlearning guarantee."
+  },
+  "models_used": [],
+  "publication_note": "Local fixture checks passed, not independent validation or user approval. Review this run before publishing."
+}

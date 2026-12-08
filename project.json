@@ -1,0 +1,13 @@
+{
+  "number": 67,
+  "name": "TombstoneIndexLab",
+  "short": "Index deletion lifecycle",
+  "summary": "Exercise persistent lexical-index tombstones, restart visibility and physical row compaction.",
+  "scope": "SQLite lexical-index logical deletion and row compaction. No filesystem erasure, backup deletion, embedding migration or privacy-unlearning guarantee.",
+  "skills": [
+    "Python",
+    "SQLite",
+    "Data Processing",
+    "Software Testing"
+  ]
+}
